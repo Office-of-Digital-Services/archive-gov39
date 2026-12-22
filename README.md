@@ -13,6 +13,6 @@ Merging to the `dev` or `main` branch automatically deploys changes.
 
 ## Production
 
-- **Site:** [gov40.archive.gov.ca.gov](https://www.gov39.archive.gov.ca.gov/)
+- **Site:** [www.gov39.archive.gov.ca.gov](https://www.gov39.archive.gov.ca.gov/)
 - **Repo:** [Office-of-Digital-Services/archive-gov39](https://github.com/Office-of-Digital-Services/archive-gov39/)
 - **Storage Account:** `sacdtpubarchivecagov39`
