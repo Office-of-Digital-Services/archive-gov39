@@ -25,11 +25,14 @@ Merging to the `dev` or `main` branch automatically deploys changes.
 
 - **Site:** [www.dev-gov39.archive.gov.ca.gov](https://www.dev-gov39.archive.gov.ca.gov)
 - **Repo:** [Office-of-Digital-Services/archive-gov39](https://github.com/Office-of-Digital-Services/archive-gov39/tree/dev) - `dev` branch
-- **Pipeline:** [Office-of-Digital-Services.archive-gov39](https://calenterprise.visualstudio.com/CDT.GO.ARCHIVE.GOV.CA.GOV/_build?definitionId=1317)
+- **Pipeline:** [CDT.GO.ARCHIVE.GOV.CA.GOV/archive-gov39-dev-ci](https://calenterprise.visualstudio.com/CDT.GO.ARCHIVE.GOV.CA.GOV/_build?definitionId=1317)
+- **Releases:** [CDT.GO.ARCHIVE.GOV.CA.GOV/dev-archive39-devsa-cd](https://calenterprise.visualstudio.com/CDT.GO.ARCHIVE.GOV.CA.GOV/_release?_a=releases&view=mine&definitionId=7)
 - **StorageAccount:** `sacdtpubarchivecagov39dev`
 
 ## Production
 
 - **Site:** [www.gov39.archive.gov.ca.gov](https://www.gov39.archive.gov.ca.gov/)
 - **Repo:** [Office-of-Digital-Services/archive-gov39](https://github.com/Office-of-Digital-Services/archive-gov39/)
+- **Pipeline:** [CDT.GO.ARCHIVE.GOV.CA.GOV/archive-gov39-ci](https://calenterprise.visualstudio.com/CDT.GO.ARCHIVE.GOV.CA.GOV/_build?definitionId=1319)
+- **Releases:** [CDT.GO.ARCHIVE.GOV.CA.GOV/prod-archive39-prodsa-cd](https://calenterprise.visualstudio.com/CDT.GO.ARCHIVE.GOV.CA.GOV/_release?_a=releases&view=mine&definitionId=8)
 - **Storage Account:** `sacdtpubarchivecagov39`
